@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1722"/>
+      <stop offset="55%" stop-color="#162433"/>
+      <stop offset="100%" stop-color="#1E352F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9483F"/>
+      <stop offset="100%" stop-color="#D7E54A"/>
+    </linearGradient>
+    <style>
+      .title { font: 800 44px 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; fill: #F3F4F1; letter-spacing: 1px; }
+      .sub { font: 500 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #A6B4C2; }
+      .pill { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.6px; }
+      @keyframes arcPulse { 0%,100% { stroke-dashoffset: 0; opacity: 0.9; } 50% { stroke-dashoffset: -28; opacity: 0.55; } }
+      @keyframes dotGlow { 0%,100% { r: 6; opacity: 1; } 50% { r: 10; opacity: 0.4; } }
+      .arc { stroke-dasharray: 8 6; animation: arcPulse 2.4s linear infinite; }
+      .glow { animation: dotGlow 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="960" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="278" rx="19" fill="none" stroke="#2D3E50" stroke-width="1.5"/>
+
+  <!-- Stylized Isometric Badminton Court on Right -->
+  <g transform="translate(565, 34)">
+    <polygon points="45,185 355,185 315,35 85,35" fill="#B9473F" opacity="0.88" stroke="#F3F4F1" stroke-width="2"/>
+    <line x1="65" y1="185" x2="100" y2="35" stroke="#F3F4F1" stroke-width="1.4" opacity="0.8"/>
+    <line x1="335" y1="185" x2="300" y2="35" stroke="#F3F4F1" stroke-width="1.4" opacity="0.8"/>
+    <line x1="200" y1="185" x2="200" y2="122" stroke="#F3F4F1" stroke-width="1.5"/>
+    <line x1="200" y1="98" x2="200" y2="35" stroke="#F3F4F1" stroke-width="1.5"/>
+    <!-- Net -->
+    <line x1="58" y1="110" x2="342" y2="110" stroke="#FFFFFF" stroke-width="3.5"/>
+    <rect x="58" y="110" width="284" height="14" fill="#FFFFFF" opacity="0.14"/>
+
+    <!-- Animated Shuttle Flight Arc -->
+    <path id="shuttlePath" d="M 125 162 Q 205 18 282 142" fill="none" stroke="#D7E54A" stroke-width="2.8" class="arc"/>
+    <circle cx="125" cy="162" r="7" fill="#D9483F" stroke="#FFF" stroke-width="2"/>
+    <circle cx="282" cy="142" r="6" fill="#D7E54A" class="glow"/>
+
+    <!-- Moving Shuttlecock along Arc -->
+    <g>
+      <circle r="6.5" fill="#D7E54A" stroke="#16202B" stroke-width="1.5">
+        <animateMotion dur="2.2s" repeatCount="indefinite" path="M 125 162 Q 205 18 282 142"/>
+      </circle>
+    </g>
+
+    <text x="200" y="212" text-anchor="middle" class="pill" fill="#D7E54A">2 FPS RALLY LOG  →  6 FPS SHOT N−2  →  15 FPS BIOMECHANICS</text>
+  </g>
+
+  <!-- Left Title & Telemetry Pills -->
+  <g transform="translate(42, 54)">
+    <rect x="0" y="0" width="168" height="26" rx="13" fill="#D7E54A"/>
+    <text x="84" y="17" text-anchor="middle" class="pill" fill="#182000">🏸 COURT NOTES · v5.0</text>
+
+    <text x="0" y="68" class="title">BADMINTON SESSION</text>
+    <text x="0" y="112" class="title" fill="url(#accent)">ANALYSIS SKILL</text>
+
+    <text x="0" y="146" class="sub">Turn any baseline phone video into frame-verified rally logs,</text>
+    <text x="0" y="168" class="sub">Shot N−2 setup attribution, 15 fps footwork mechanics &amp; A4 PDFs.</text>
+
+    <!-- Multi-Agent Badges -->
+    <g transform="translate(0, 188)">
+      <rect x="0" y="0" width="108" height="26" rx="7" fill="#1E2B3A" stroke="#395068"/>
+      <text x="54" y="17" text-anchor="middle" class="pill" fill="#E9EDF1">Antigravity</text>
+
+      <rect x="116" y="0" width="96" height="26" rx="7" fill="#1E2B3A" stroke="#395068"/>
+      <text x="164" y="17" text-anchor="middle" class="pill" fill="#E9EDF1">Claude</text>
+
+      <rect x="220" y="0" width="96" height="26" rx="7" fill="#1E2B3A" stroke="#395068"/>
+      <text x="268" y="17" text-anchor="middle" class="pill" fill="#E9EDF1">ChatGPT</text>
+
+      <rect x="324" y="0" width="96" height="26" rx="7" fill="#1E2B3A" stroke="#395068"/>
+      <text x="372" y="17" text-anchor="middle" class="pill" fill="#E9EDF1">Gemini</text>
+
+      <rect x="428" y="0" width="90" height="26" rx="7" fill="#1E2B3A" stroke="#395068"/>
+      <text x="473" y="17" text-anchor="middle" class="pill" fill="#E9EDF1">Cursor+</text>
+    </g>
+  </g>
+</svg>

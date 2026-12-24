@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #111821; }
+      .card { fill: #18222E; stroke: #2B3B4E; stroke-width: 1.5; }
+      .h { font: 800 20px 'Arial Narrow', Arial, sans-serif; letter-spacing: 0.6px; }
+      .b { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #B8C4D0; }
+      .m { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes fovPulse { 0%,100% { opacity: 0.22; } 50% { opacity: 0.42; } }
+      @keyframes camPing { 0%,100% { r: 9; opacity: 0.9; } 50% { r: 16; opacity: 0.2; } }
+      @keyframes blockWarn { 0%,100% { opacity: 0.85; } 50% { opacity: 0.25; } }
+      .fov-good { animation: fovPulse 2.6s ease-in-out infinite; }
+      .ping { animation: camPing 2s ease-out infinite; }
+      .warn-blink { animation: blockWarn 1.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="960" height="410" rx="18" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="h" fill="#F3F4F1">🎥 ANIMATED CAMERA PLACEMENT &amp; ANGLE GUIDE (BASELINE PHONE SETUP)</text>
+  <text x="32" y="58" class="b">Why raising your phone to 1.4–1.7 m and shifting 1.0–1.5 m off-centre unlocks clean 6 fps &amp; 15 fps tracking</text>
+
+  <!-- LEFT PANEL: AVOID (Floor Dead-Centre Portrait) -->
+  <g transform="translate(28, 76)">
+    <rect width="436" height="308" rx="14" class="card"/>
+    <rect x="16" y="14" width="256" height="24" rx="12" fill="#3B2020"/>
+    <text x="144" y="30" text-anchor="middle" class="m" fill="#F2766B">❌ AVOID: FLOOR · DEAD-CENTRE · PORTRAIT</text>
+
+    <!-- Court Top-Down -->
+    <g transform="translate(118, 54)">
+      <rect x="0" y="0" width="200" height="175" rx="3" fill="#8E3B35" stroke="#E9EDF1" stroke-width="1.5"/>
+      <line x1="16" y1="0" x2="16" y2="175" stroke="#E9EDF1" stroke-width="1"/>
+      <line x1="184" y1="0" x2="184" y2="175" stroke="#E9EDF1" stroke-width="1"/>
+      <line x1="0" y1="62" x2="200" y2="62" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="100" y1="62" x2="100" y2="175" stroke="#E9EDF1" stroke-width="1.2"/>
+
+      <!-- Narrow Portrait FoV Cone clipping sidelines -->
+      <polygon points="100,198 32,0 168,0" fill="#F2766B" opacity="0.22"/>
+      <line x1="100" y1="198" x2="32" y2="0" stroke="#F2766B" stroke-dasharray="4 3" stroke-width="1.5"/>
+      <line x1="100" y1="198" x2="168" y2="0" stroke="#F2766B" stroke-dasharray="4 3" stroke-width="1.5"/>
+
+      <!-- Occlusion Line straight up middle -->
+      <line x1="100" y1="198" x2="100" y2="75" stroke="#FFD166" stroke-width="2.5" stroke-dasharray="5 4" class="warn-blink"/>
+
+      <!-- Rear Player blocking Front-T Player -->
+      <circle cx="100" cy="142" r="11" fill="#38BDF8" stroke="#FFF" stroke-width="2"/>
+      <text x="100" y="146" text-anchor="middle" class="m" fill="#0B131E">B</text>
+
+      <circle cx="100" cy="88" r="10" fill="#111821" stroke="#F2766B" stroke-width="2" class="warn-blink"/>
+      <text x="100" y="92" text-anchor="middle" class="m" fill="#F2766B">F?</text>
+
+      <!-- Clipped Wide Corners -->
+      <text x="8" y="128" class="m" fill="#F2766B">✂️</text>
+      <text x="178" y="128" class="m" fill="#F2766B">✂️</text>
+
+      <!-- Floor Camera -->
+      <circle cx="100" cy="198" r="8" fill="#F2766B"/>
+      <text x="100" y="216" text-anchor="middle" class="m" fill="#F2766B">0.0 m Floor (T-Line)</text>
+    </g>
+
+    <text x="20" y="282" class="b">• Rear player eclipses front-T player on serves &amp; smashes</text>
+    <text x="20" y="299" class="b">• Portrait wastes 55% pixels on roof/floor &amp; clips tramlines</text>
+  </g>
+
+  <!-- RIGHT PANEL: RECOMMENDED (1.5m Tripod, 1.2m Offset, Landscape 60fps) -->
+  <g transform="translate(496, 76)">
+    <rect width="436" height="308" rx="14" class="card" stroke="#4FC48C"/>
+    <rect x="16" y="14" width="326" height="24" rx="12" fill="#173328"/>
+    <text x="179" y="30" text-anchor="middle" class="m" fill="#4FC48C">✅ TARGET: 1.5m TRIPOD · 1.2m OFFSET · LANDSCAPE 60FPS</text>
+
+    <!-- Court Top-Down -->
+    <g transform="translate(76, 54)">
+      <rect x="0" y="0" width="200" height="175" rx="3" fill="#B9473F" stroke="#FFFFFF" stroke-width="1.5"/>
+      <line x1="16" y1="0" x2="16" y2="175" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="184" y1="0" x2="184" y2="175" stroke="#FFFFFF" stroke-width="1"/>
+      <line x1="0" y1="62" x2="200" y2="62" stroke="#FFFFFF" stroke-width="3"/>
+      <line x1="100" y1="62" x2="100" y2="175" stroke="#FFFFFF" stroke-width="1.2"/>
+
+      <!-- Wide Landscape FoV Cone from Offset Tripod covering ALL 4 corners -->
+      <polygon points="142,198 -16,0 216,0" fill="#4FC48C" class="fov-good"/>
+      <line x1="142" y1="198" x2="-16" y2="0" stroke="#4FC48C" stroke-width="1.5"/>
+      <line x1="142" y1="198" x2="216" y2="0" stroke="#4FC48C" stroke-width="1.5"/>
+
+      <!-- Clean Sightlines to BOTH Front-T & Rear Player -->
+      <line x1="142" y1="198" x2="100" y2="86" stroke="#D7E54A" stroke-width="1.8" stroke-dasharray="4 3"/>
+      <line x1="142" y1="198" x2="92" y2="144" stroke="#D7E54A" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+      <!-- Rear & Front Players clearly separated -->
+      <circle cx="92" cy="144" r="11" fill="#38BDF8" stroke="#FFF" stroke-width="2"/>
+      <text x="92" y="148" text-anchor="middle" class="m" fill="#0B131E">B</text>
+
+      <circle cx="100" cy="86" r="11" fill="#D7E54A" stroke="#16202B" stroke-width="2"/>
+      <text x="100" y="90" text-anchor="middle" class="m" fill="#16202B">F</text>
+
+      <!-- Offset Tripod Camera with Animated Ping -->
+      <circle cx="142" cy="198" r="12" fill="#4FC48C" class="ping"/>
+      <circle cx="142" cy="198" r="7" fill="#D7E54A" stroke="#111821" stroke-width="2"/>
+      <line x1="100" y1="198" x2="142" y2="198" stroke="#D7E54A" stroke-width="2"/>
+      <text x="121" y="214" text-anchor="middle" class="m" fill="#D7E54A">↔ 1.2m Offset · 1.5m High</text>
+    </g>
+
+    <!-- Step-by-Step Callout Stack on Far Right -->
+    <g transform="translate(298, 58)">
+      <rect x="0" y="0" width="122" height="42" rx="8" fill="#111821" stroke="#2B3B4E"/>
+      <text x="10" y="17" class="m" fill="#D7E54A">1. 4K @ 60 fps</text>
+      <text x="10" y="32" class="b" style="font-size:11px">Video Boost OFF</text>
+
+      <rect x="0" y="50" width="122" height="42" rx="8" fill="#111821" stroke="#2B3B4E"/>
+      <text x="10" y="67" class="m" fill="#4FC48C">2. Landscape</text>
+      <text x="10" y="82" class="b" style="font-size:11px">1x or 0.7x lens</text>
+
+      <rect x="0" y="100" width="122" height="42" rx="8" fill="#111821" stroke="#2B3B4E"/>
+      <text x="10" y="117" class="m" fill="#38BDF8">3. Height 1.5m</text>
+      <text x="10" y="132" class="b" style="font-size:11px">See shuttle depth</text>
+
+      <rect x="0" y="150" width="122" height="42" rx="8" fill="#111821" stroke="#2B3B4E"/>
+      <text x="10" y="167" class="m" fill="#F06A5F">4. Lock AE/AF</text>
+      <text x="10" y="182" class="b" style="font-size:11px">Hold net tape 2s</text>
+    </g>
+
+    <text x="20" y="282" class="b">• Diagonal offset separates Front-T crouch from Rear smasher</text>
+    <text x="20" y="299" class="b">• 60 fps (16.7 ms/frame) doubles shuttle &amp; split-step precision</text>
+  </g>
+</svg>

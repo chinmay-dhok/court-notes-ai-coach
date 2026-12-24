@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #111821; }
+      .box { fill: #18222E; stroke: #2F4256; stroke-width: 1.5; }
+      .t { font: 800 16px 'Arial Narrow', Arial, sans-serif; fill: #F3F4F1; letter-spacing: 0.5px; }
+      .s { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #9FB0C0; }
+      .k { font: 700 11px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes flowDash { to { stroke-dashoffset: -24; } }
+      .pipe { stroke: #D7E54A; stroke-width: 2.5; stroke-dasharray: 6 6; animation: flowDash 1s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="960" height="190" rx="16" class="bg"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(22, 26)">
+    <rect width="206" height="138" rx="12" class="box"/>
+    <rect x="14" y="14" width="84" height="22" rx="6" fill="#253546"/>
+    <text x="56" y="29" text-anchor="middle" class="k" fill="#D7E54A">STAGE 1 · 2 FPS</text>
+    <text x="14" y="58" class="t">FULL-GAME RALLY LOG</text>
+    <text x="14" y="80" class="s">• 100% frames on sheets</text>
+    <text x="14" y="98" class="s">• Zero cherry-picking</text>
+    <text x="14" y="116" class="s">• Serve-switch verification</text>
+  </g>
+
+  <line x1="228" y1="95" x2="256" y2="95" class="pipe"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(256, 26)">
+    <rect width="212" height="138" rx="12" class="box" stroke="#D9483F"/>
+    <rect x="14" y="14" width="88" height="22" rx="6" fill="#3B2020"/>
+    <text x="58" y="29" text-anchor="middle" class="k" fill="#F2766B">STAGE 2 · 6 FPS</text>
+    <text x="14" y="58" class="t">SHOT N−2 SETUP AUDIT</text>
+    <text x="14" y="80" class="s">• Creator vs. Finisher (0.5/0.5)</text>
+    <text x="14" y="98" class="s">• Direct Err vs. Hospital Lift</text>
+    <text x="14" y="116" class="s">• 6-Zone + Pacing Decay</text>
+  </g>
+
+  <line x1="468" y1="95" x2="496" y2="95" class="pipe"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(496, 26)">
+    <rect width="212" height="138" rx="12" class="box" stroke="#38BDF8"/>
+    <rect x="14" y="14" width="94" height="22" rx="6" fill="#162E40"/>
+    <text x="61" y="29" text-anchor="middle" class="k" fill="#38BDF8">STAGE 3 · 15 FPS</text>
+    <text x="14" y="58" class="t">ROOT-CAUSE MECHANICS</text>
+    <text x="14" y="80" class="s">• Green/Yellow/Red height</text>
+    <text x="14" y="98" class="s">• Popov split-step &amp; foot lift</text>
+    <text x="14" y="116" class="s">• Timed Shuttle Knockdown</text>
+  </g>
+
+  <line x1="708" y1="95" x2="736" y2="95" class="pipe"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(736, 26)">
+    <rect width="202" height="138" rx="12" class="box" stroke="#4FC48C"/>
+    <rect x="14" y="14" width="96" height="22" rx="6" fill="#173328"/>
+    <text x="62" y="29" text-anchor="middle" class="k" fill="#4FC48C">STAGE 4 · SHIP</text>
+    <text x="14" y="58" class="t">COURT NOTES HTML/PDF</text>
+    <text x="14" y="80" class="s">• Live rally GIF highlights</text>
+    <text x="14" y="98" class="s">• Scoreworm &amp; heatmap</text>
+    <text x="14" y="116" class="s">• Multi-page A4 PDF print</text>
+  </g>
+</svg>

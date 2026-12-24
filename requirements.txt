@@ -1,0 +1,8 @@
+# System tools
+#   ffmpeg >= 4 (ffmpeg, ffprobe)
+#   poppler-utils (pdfinfo, pdftoppm)  -- only for checking PDFs
+#   Node >= 18 with: npm i playwright && npx playwright install chromium   -- for 08_pdf.js
+#   fonts: DejaVu (panels) ; the report loads Barlow Condensed / Public Sans / JetBrains Mono from Google Fonts and falls back to system fonts offline
+# Python >= 3.10
+Pillow>=9
+python-docx>=0.8   # optional, only if a .docx write-up is wanted
